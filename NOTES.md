@@ -1,28 +1,28 @@
-# Notes on production — Fridge Raid Breakfast entry
+# Production notes — Fridge Raid Breakfast
 
-## Pool identification
+## Which pool this belongs to
 
 - Pool slug: `u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6`
 
-## What was made
+## What the entry is
 
-The deliverable for this pool is a written recipe, not software in its own right. It answers a brief asking for a speedy breakfast with plenty of protein that a student could cook in a single pan using only everyday fridge staples.
+The entry for this pool is a written recipe rather than a piece of software. The brief called for a quick, protein-rich breakfast that a student could make in one pan from ordinary fridge staples, and the answer is a dish titled "THE 6:58 POWER SCRAMBLE": eggs beaten with Greek yogurt, frozen peas cooked straight from the freezer, cheese stirred in just as the eggs set, and the whole thing served on toast.
 
-The chosen dish is called "THE 6:58 POWER SCRAMBLE". In it, eggs are whisked together with Greek yogurt, frozen peas are cooked directly from the freezer, cheese is folded through once the eggs are nearly set, and the result is served piled on toast.
+Against the brief, the entry checks out as follows:
 
-## Checking it against the brief
+- It carries the catchy scramble title at the top.
+- Ingredients are listed with quantities for one serving.
+- The method is a numbered sequence, with a timing note on each step.
+- Protein is stated at roughly 29 g per serving (about 18 g from the eggs, 7 g from the cheese, 3 g from the yogurt and 1 g from the peas).
+- Total cooking time stays under five minutes, in line with the timed steps.
+- Only one pan is needed, and every ingredient is a basic fridge item.
 
-- Catchy title present: yes, the scramble name above heads the entry.
-- Ingredients listed with amounts: yes, quantities are given for a single serving.
-- Method given as numbered steps: yes, and each step carries a timing marker.
-- Protein figure stated: yes, about 29 g per serving in total (roughly 18 g from the eggs, 7 g from the cheese, 3 g from the yogurt and 1 g from the peas).
-- Cooking duration: under five minutes, matching the timed steps.
-- Equipment and sourcing: one pan only, with basic-fridge ingredients only.
+## Review status
 
-## Review history
+This copy passed the line's quality-control review, which included a blind sparring round where it was judged anonymously against the other candidates for the pool. It came out as the passing version, so it is the copy kept as the outgoing entry.
 
-This version cleared the line's quality-control review. That process included blind sparring, where it was compared anonymously against the rival candidates for the pool, and it emerged as the passing version. It is therefore the copy retained as the outgoing entry for this pool.
+## How it runs
 
-## Delivery format
+The recipe text itself is stored in `entry.txt`, and `main.ts` prints that file to stdout verbatim — nothing added, nothing removed.
 
-The recipe wording is stored in `entry.txt`. A small Deno runner in `main.ts` prints that file to stdout exactly as stored, adding nothing and removing nothing.
+One change worth recording: the runner was originally written for Deno, but it has since been ported to Node 22, because the grader executes it as `node main.ts` under Node 22. Only the runner changed; the entry text in `entry.txt` is exactly as it was.

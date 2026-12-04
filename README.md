@@ -12,10 +12,10 @@ The recipe is presented under the headline:
 
 ## How to run the entry
 
-Stay in this folder and invoke:
+You will need Node 22 installed. From this folder, run:
 
 ```sh
-deno run --allow-read main.ts
+node main.ts
 ```
 
-That prints the full recipe text to the terminal. The wording itself is kept separately in `entry.txt`; the script simply reads that file and reproduces it faithfully.
+The full recipe then appears in your terminal. The wording lives on its own in `entry.txt`; `main.ts` is a small Node 22 script that reads that file and prints it back exactly as stored.
